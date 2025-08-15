@@ -18,7 +18,7 @@
 
 # --- CONFIGURACIÓN GENERAL ---
 VERSION="10.4"
-DIAS_DE_AVISO="10 5 3 1 0" # Días de aviso para notificaciones. ¡Editable desde el menú!
+DIAS_DE_AVISO="10 5 3 1 0"
 # --- CONFIGURACIÓN POR DEFECTO DE TELEGRAM ---
 TELEGRAM_BOT_TOKEN="7301429582:AAE-9-JpNpM1z7DoB7PcLqMLedi7vXoQO08" # Token del Bot de Telegram
 TELEGRAM_CHAT_ID="-1002348233546" # ID del chat por defecto
@@ -868,10 +868,10 @@ TIRA.FOO             Lisa02          L04       62.233.36.44      02    P300     
 TIRA.FOO             Lisa03          L04       193.176.244.81    02    P300     S      -1002586268233     3      TIRA.FOO             -
 TIRA.FOO             Lisa04-VOD      L04       45.94.220.25      06    P300     S      -1002586268233     3      TIRA.FOO             -
 MOSQUETEROS          Mos-A1          L05       45.140.143.17     10    P400     S      -1002720645386     49     MOSQUETEROS          -
-MOSQUETEROS          Mos-A2          L04       62.233.36.33      30    P332     N      -1002720645386     49     MOSQUETEROS          -
+MOSQUETEROS          Mos-A2          L04       62.233.36.33      30    P400     N      -1002720645386     49     MOSQUETEROS          -
 OCULUS               Ocl-A1          L05       45.94.222.211     25    P400     N      -1002862655277     4      OCULUS               -
-OLENTZERO            Zero-A2         L03       85.203.43.27      01    P285     S      -1002791999819     2      XEXU                 25
-OLENTZERO            Zero-A3         L04       193.176.244.81    01    P332     S      -1002791999819     6      GUILLE               25
+OLENTZERO            Zero-A2         L03       45.94.222.100     01    P285     S      -1002791999819     2      XEXU                 25
+GUILLE               Zero-A3         L04       193.176.244.81    01    P350     S      -1002812972702     2      OLENZTZERO           -
 OLENTZERO            Zero-A4         L03       146.19.162.74     01    P285     S      -1002791999819     2      XEXU                 25
 LisaFree             LisaFree        L04       45.94.222.71      15    GRATIS   N      -                  -      -                    -
 # --- FIN DE DATOS ---
@@ -895,5 +895,6 @@ P125     125      https://buy.stripe.com/dRmbJ10A48xlf3c1y8dnW0D    Servidor_Bas
 P285     285      https://buy.stripe.com/7sY9AT1E8cNB2gq7WwdnW0l    Servidor_Basico_285
 P300     300      https://buy.stripe.com/3cIcN55UodRF9ISa4EdnW0p    Servidor_Estandar_300
 P332     332.50   https://buy.stripe.com/cNi3cveqU7thcV4b8IdnW0F    Servidor_Avanzado_332
+P350     350      https://buy.stripe.com/8x25kD4QkdRFaMW2CcdnW0t    Avanzad0_350
 P400     400      https://buy.stripe.com/fZu4gzdmQdRFf3cb8IdnW0h    Servidor_Avanzado_400
 # --- FIN DE PLANES DE PAGO ---
